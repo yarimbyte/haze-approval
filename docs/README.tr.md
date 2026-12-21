@@ -28,7 +28,11 @@ Yapay zekâ ajanı bir işlem yapmadan önce onayınızı ister.
 
 Kullanılan teknoloji: Python, React
 
-Kod, lisansı ve kurulum rehberi birlikte gelecek. Şu durumu da kapsasın dediğiniz bir şey varsa issue açın, Türkçe
+Kod ve kurulum rehberi birlikte gelecek. Şu durumu da kapsasın dediğiniz bir şey varsa issue açın, Türkçe
 olur.
+
+## Lisans
+
+[Apache License 2.0](../LICENSE)
 
 Diğer projeler ve videolar: [yarimbyte](https://github.com/yarimbyte) · [YouTube](https://www.youtube.com/@yarimbyte) · [Instagram](https://www.instagram.com/yarimbyte)
