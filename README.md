@@ -20,6 +20,11 @@ Delete 14 files from "Old invoices"?
 [ Approve ]   [ Reject ]        expires in 5 min
 ```
 
+This is how it looks in our own assistant today: it asked before installing an update, and the card was approved.
+The screen is not part of this project.
+
+![An approved card in Turkish that lists exactly which parts will be updated, from which version to which](docs/images/approved-card.png)
+
 ## How it will behave
 
 - Shows the exact action, not a summary of it.

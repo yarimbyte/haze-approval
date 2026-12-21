@@ -20,6 +20,11 @@ Yapay zekâ ajanı bir işlem yapmadan önce onayınızı ister.
 [ Onayla ]   [ Reddet ]        5 dk içinde geçersiz
 ```
 
+Bugün kendi asistanımızda böyle görünüyor: güncelleme kurmadan önce sordu, kart onaylandı. Bu ekran projenin
+parçası değil.
+
+![Onaylanmış kart: hangi parçaların hangi sürümden hangi sürüme güncelleneceğini tek tek gösteriyor](images/approved-card.png)
+
 ## Nasıl davranacak
 
 - İşin özetini değil, tam olarak kendisini gösterir.
