@@ -2,7 +2,7 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-AI agents can now send mails, delete files and spend money. This puts a card in between: here is what I am about to do, yes or no?
+Asks for your approval before an AI agent runs an action.
 
 > 🚧 **In progress: there is no code here yet.** A first version runs in my own home; I am turning it into something you
 > can install.

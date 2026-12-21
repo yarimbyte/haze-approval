@@ -2,7 +2,7 @@
 
 [🇬🇧 English](../README.md)
 
-Yapay zekâ ajanları mail gönderebiliyor, dosya silebiliyor, para harcayabiliyor. Bu proje araya bir kart koyar: şunu yapmak üzereyim, evet mi hayır mı?
+Yapay zekâ ajanı bir işlem yapmadan önce onayınızı ister.
 
 > 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye
 > dönüştürüyorum.
