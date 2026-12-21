@@ -2,17 +2,35 @@
 
 [🇬🇧 English](../README.md)
 
-Yapay zekânın yapmak üzere olduğu işi gösterir, yalnızca siz onaylarsanız bir kez yapar.
+**Yapay zekâ bir iş yapmadan önce size sorar: tam olarak ne yapacağını görür, onaylar ya da reddedersiniz.**
 
-🚧 **Yapım aşamasında: burada henüz kod yok.** Evdeki kişisel yapay zekâm Haze'in içinde zaten çalışıyor, tek başına da
-çalışsın diye ayrılıyor.
+Yapay zekâ ajanları mail gönderebiliyor, dosya silebiliyor, para harcayabiliyor. Bu proje araya bir kart koyar: şunu yapmak üzereyim, evet mi hayır mı?
 
-## Ne yapacak
+> 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye
+> dönüştürüyorum.
 
-- İşi yapmadan önce tam olarak ne olacağını gösterir; onaylar, reddeder ya da iptal edersiniz, süresi de dolabilir.
-- Onaylanan iş bir kez çalışır, çift tıklamada ya da tekrar gönderimde de.
-- Siz gördükten sonra iş değişirse onay geçersiz olur.
+## Kimin işine yarar?
+
+- Bir yapay zekâ ajanına mailinizi, dosyalarınızı ya da mağazanızı açıyorsanız
+- Ekibinizde riskli adımları bir insan onaylasın istiyorsanız
+- Neyi kimin onayladığını sonradan görmek istiyorsanız
+
+## Nasıl görünecek
+
+```text
+"Eski faturalar" klasöründen 14 dosya silinsin mi?
+[ Onayla ]   [ Reddet ]        5 dk içinde geçersiz
+```
+
+## Nasıl davranacak
+
+- İşin özetini değil, tam olarak kendisini gösterir.
+- Onaylanan iş bir kez çalışır, çift tıklansa da.
+- Siz gördükten sonra iş değişirse onayınız geçersiz olur.
 
 Kullanılan teknoloji: Python, React
 
-Kod, lisansı ve kurulum rehberi birlikte gelecek. Diğer projeler [yarimbyte sayfasında](https://github.com/yarimbyte).
+Kod, lisansı ve kurulum rehberi birlikte gelecek. Şu durumu da kapsasın dediğiniz bir şey varsa issue açın, Türkçe
+olur.
+
+Diğer projeler ve videolar: [yarimbyte](https://github.com/yarimbyte) · [YouTube](https://www.youtube.com/@yarimbyte) · [Instagram](https://www.instagram.com/yarimbyte)
