@@ -4,8 +4,8 @@
 
 Yapay zekâ ajanı bir işlem yapmadan önce onayınızı ister.
 
-> 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye
-> dönüştürüyorum.
+> 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi sistemimizde çalışıyor, sizin de kurabileceğiniz bir
+> araca dönüştürüyoruz.
 
 ## Kimin işine yarar?
 
