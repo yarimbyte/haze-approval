@@ -2,8 +2,6 @@
 
 [🇬🇧 English](../README.md)
 
-**Yapay zekâ bir iş yapmadan önce size sorar: tam olarak ne yapacağını görür, onaylar ya da reddedersiniz.**
-
 Yapay zekâ ajanları mail gönderebiliyor, dosya silebiliyor, para harcayabiliyor. Bu proje araya bir kart koyar: şunu yapmak üzereyim, evet mi hayır mı?
 
 > 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye

@@ -2,8 +2,6 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-**Asks you before an AI agent does something: you see the exact action, then approve or reject it.**
-
 AI agents can now send mails, delete files and spend money. This puts a card in between: here is what I am about to do, yes or no?
 
 > 🚧 **In progress: there is no code here yet.** A first version runs in my own home; I am turning it into something you
